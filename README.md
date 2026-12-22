@@ -15,7 +15,7 @@ I'm an undergraduate student pursuing a **Bachelor's in Statistical Data Science
 I'm passionate about **Data Science, _```Artificial Intelligence```_, and Data Analytics**. I enjoy solving real-world problems through programming and continuously improving my technical skills by building practical projects.
 
 * 🎓 Statistical Data Science Student
-* 🐍 Learning Python & Database Management (SQL)
+* 🐍 Learning **Python** & Database Management (SQL)
 * 📊 Interested in Data Analytics, Machine Learning & AI 
 * 🚀 Building projects and improving every day
 * ⚡ Goal: Become a Data Scientist
